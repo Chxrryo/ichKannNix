@@ -126,6 +126,10 @@
         makecell
         multirow
 	booktabs
+	xltabular
+	ltablex
+	titlespec
+	tocloft
 
 	# biblatex
 	biblatex
