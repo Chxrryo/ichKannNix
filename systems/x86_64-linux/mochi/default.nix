@@ -116,15 +116,28 @@
     android-studio
 
     # latex
+    biber
     (pkgs.texlive.withPackages (
       texPkgs: with texPkgs; [
         scheme-medium
         citation-style-language
         luatex
-        minted
         upquote
         makecell
         multirow
+	booktabs
+
+	# biblatex
+	biblatex
+	biblatex-ieee
+	csquotes
+
+	# minted
+	minted
+	float
+	fancyvrb
+	xstring
+	lineno
       ]
     ))
 
