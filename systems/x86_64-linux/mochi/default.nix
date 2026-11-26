@@ -125,23 +125,23 @@
         upquote
         makecell
         multirow
-	booktabs
-	xltabular
-	ltablex
-	titlespec
-	tocloft
+        xltabular
+        booktabs
+        ltablex
+        titlesec
+        tocloft
 
-	# biblatex
-	biblatex
-	biblatex-ieee
-	csquotes
+        # biblatex
+        biblatex
+        biblatex-ieee
+        csquotes
 
-	# minted
-	minted
-	float
-	fancyvrb
-	xstring
-	lineno
+        # minted
+        minted
+        float
+        fancyvrb
+        xstring
+        lineno
       ]
     ))
 
