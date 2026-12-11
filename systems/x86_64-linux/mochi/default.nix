@@ -114,6 +114,7 @@
   environment.systemPackages = with pkgs; [
     vscodium-fhs
     android-studio
+    texliveFull
 
     # latex
     biber
