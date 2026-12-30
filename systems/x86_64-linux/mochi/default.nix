@@ -105,6 +105,7 @@
       "kvm"
       "networkmanager"
       "wheel"
+      "input"
     ];
   };
 
